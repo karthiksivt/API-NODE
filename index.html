@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ReqRes API Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <h1>ReqRes API Dashboard</h1>
+
+  <!-- LOGIN SECTION -->
+  <div id="login-section">
+    <p style="font-size: 14px; color: #555;">
+  Test login:<br />
+  Email: <b>eve.holt@reqres.in</b><br />
+  Password: <b>123</b>
+</p>
+    <h2>Login</h2>
+
+    <label>Email</label><br />
+    <input type="email" id="email" placeholder="Enter email" /><br /><br />
+
+    <label>Password</label><br />
+    <input type="password" id="password" placeholder="Enter password" /><br /><br />
+
+    <button id="loginBtn">Login</button>
+
+    <p id="loginMessage"></p>
+
+    <!-- USERS SECTION -->
+
+
+  </div>
+
+
+<div id="logout-section" style="display: none;">
+  <p>You are logged in ✅</p>
+  <button id="logoutBtn">Logout</button>
+</div>
+
+<div id="users-section" style="display: none;">
+  <h2>Users</h2>
+  <button id="loadUsersBtn">Load Users</button>
+  <div id="usersList" style="margin-top: 15px;"></div>
+</div>
+
+
+  <script src="app.js"></script>
+</body>
+</html>
