@@ -1,4 +1,3 @@
-const REQRES_API_KEY = "reqres_12b890111ce74ff6ab33dff347151beb";
 
 
 
@@ -40,14 +39,13 @@ loginBtn.addEventListener("click", async () => {
 
   try {
     // C) Call the API
-    const response = await fetch("https://reqres.in/api/login", {
-      method: "POST", // sending data
-      headers: {
-  "Content-Type": "application/json",
-  "x-api-key": REQRES_API_KEY
-},
-      body: JSON.stringify({ email, password }), // convert JS object to JSON text
-    });
+   const response = await fetch("http://localhost:3000/api/login", {
+  method: "POST",
+  headers: {
+    "Content-Type": "application/json"
+  },
+  body: JSON.stringify({ email, password })
+});
 
     // D) Convert response body JSON -> JS object
     const data = await response.json();
@@ -92,12 +90,7 @@ loadUsersBtn.addEventListener("click", async () => {
 
 
   try {
-    const response = await fetch("https://reqres.in/api/users?page=1", {
-      method: "GET",
-      headers: {
-        "x-api-key": REQRES_API_KEY
-      }
-    });
+    const response = await fetch("http://localhost:3000/api/users?page=1");
 
     const data = await response.json();
 
